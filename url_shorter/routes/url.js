@@ -1,10 +1,12 @@
 const express = require("express");
-const {handleGenerateShorturl,handlerRedirect} = require("../controller/url");
+const {handleGenerateShorturl,handlerRedirect,handleGetAllUsers} = require("../controller/url");
 
 const route = express.Router();
 
 route.post("/",handleGenerateShorturl);
 
-route.get("/:shortedid",handlerRedirect)
+route.get("/:shortedid",handlerRedirect);
+
+route.get("/",handleGetAllUsers);
 
 module.exports = route;
