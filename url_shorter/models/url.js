@@ -3,11 +3,11 @@ const mongoose = require("mongoose");
 const URL = new mongoose.Schema({
     url:{
         type:String,
-        require:true,
+        required:true,
     },
     shorturl:{
         type:String,
-        require:true,
+        required:true,
         unique:true,
     },
     History:[{timestamp:{type:Number,}}],

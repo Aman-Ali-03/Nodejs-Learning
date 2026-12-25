@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Short Url</title>
+</head>
+<body>
+    <h1>Url Shortener</h1>
+    <form action="/create" method="post">
+        <label for="url" > Enter your Url: </label>
+        <input type="text" name="url" placeholder="www.example.com" required>
+        <button type="submit">Generate Short URL</button>
+    </form>
+    <% if (id) { %>
+        <h3>Your Short URL:</h3>
+        <a href="/url/<%= id %>">
+            /url/<%= id %>
+        </a>
+    <% } %>
+</body>
+</html>
