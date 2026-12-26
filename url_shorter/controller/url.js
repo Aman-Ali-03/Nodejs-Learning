@@ -31,6 +31,7 @@ async function handleGetAllUsers(req, res) {
   // res.send(html);
   return res.render("home",{
     urls:allusers,
+    index:0,
   });
 }
 

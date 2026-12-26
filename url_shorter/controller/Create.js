@@ -10,8 +10,9 @@ async function handleCreateShortUrl(req, res) {
     shorturl: shortedid,
     History: [],
   });
-  return res.render("Create", {
+  return res.render("home", {
     id: shortedid,
+    url:Url,
   });
 }
 

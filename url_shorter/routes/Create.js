@@ -4,7 +4,7 @@ const {handleCreateShortUrl} = require("../controller/Create");
 const createroute = express.Router();
 
 createroute.get("/", (req, res) => {
-    res.render("Create", { id: null });
+    res.render("home", { id: null });
 });
 
 createroute.post("/",handleCreateShortUrl);
